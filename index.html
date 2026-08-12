@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MTsN 2 Rokan Hilir — Website Resmi</title>
+<meta name="description" content="Website resmi MTsN 2 Rokan Hilir">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home"><span class="mark">MT</span><span><b>MTsN 2 Rokan Hilir</b><small>Portal Resmi Madrasah</small></span></a>
+    <button class="hamb" onclick="document.querySelector('nav').classList.toggle('show')">☰</button>
+    <nav>
+      <a href="#home">Beranda</a><a href="#profil">Profil</a><a href="#guru">Guru</a><a href="#berita">Berita</a>
+      <a href="#agenda">Agenda</a><a href="#galeri">Galeri</a><a href="#ppdb">SPMB</a><a href="#dokumen">Dokumen</a><a href="#kontak">Kontak</a>
+      <button class="adminBtn" onclick="openAdmin()">Admin</button>
+    </nav>
+  </div>
+</header>
+
+<section id="home" class="hero"><div class="wrap heroGrid">
+  <div><span class="pill">WEBSITE RESMI • 2026</span><h1>MTsN 2<br><em>Rokan Hilir</em></h1>
+  <p>Mewujudkan generasi berilmu, berakhlak, mandiri, berprestasi, dan siap menghadapi masa depan.</p>
+  <div class="buttons"><a class="btn" href="#profil">Profil Madrasah</a><a class="btn light" href="#ppdb">Info SPMB</a></div></div>
+  <div class="heroPanel"><span>✦</span><h2>Selamat Datang</h2><p>Pusat informasi, layanan, dan dokumentasi MTsN 2 Rokan Hilir.</p><div class="stats"><b><strong>3</strong>Kelas</b><b><strong>∞</strong>Potensi</b><b><strong>2026</strong>Tahun</b></div></div>
+</div></section>
+
+<section id="profil" class="section"><div class="wrap two"><div><label>PROFIL</label><h2>Membangun masa depan melalui pendidikan.</h2><p>MTsN 2 Rokan Hilir mengembangkan pendidikan yang memadukan pembelajaran, karakter, nilai keislaman, dan keterampilan abad ke-21.</p><p>Portal ini dirancang sebagai pusat informasi digital bagi siswa, orang tua, guru, dan masyarakat.</p></div>
+<div class="info"><div><small>Nama</small><b>MTsN 2 Rokan Hilir</b></div><div><small>Alamat</small><b>Darussalam No.105A, Bagan Batu Kota</b></div><div><small>Jenjang</small><b>Madrasah Tsanawiyah</b></div><div><small>Status</small><b>Madrasah Negeri</b></div></div></div></section>
+
+<section id="guru" class="section gray"><div class="wrap"><label>SUMBER DAYA MANUSIA</label><h2>Guru & Tenaga Kependidikan</h2><div class="cards three">
+<article class="person"><div class="avatar">KA</div><h3>Hj. Sori Alam Harahap, S.Pd</h3><p>Kepala MTsN 2 Rokan Hilir</p></article>
+<article class="person"><div class="avatar">GT</div><h3>Guru & Tenaga Kependidikan</h3><p>Tim pendidik profesional</p></article>
+<article class="person"><div class="avatar">OS</div><h3>Organisasi Siswa</h3><p>Wadah pengembangan kepemimpinan siswa</p></article>
+</div></div></section>
+
+<section id="berita" class="section"><div class="wrap"><label>INFORMASI</label><h2>Berita & Pengumuman</h2><div id="news" class="cards three"></div></div></section>
+<section id="agenda" class="section gray"><div class="wrap"><label>AGENDA</label><h2>Kegiatan Madrasah</h2><div id="events" class="cards three"></div></div></section>
+<section id="galeri" class="section"><div class="wrap"><label>DOKUMENTASI</label><h2>Galeri Kegiatan</h2><div id="gallery" class="gallery"></div></div></section>
+
+<section id="ppdb" class="section dark"><div class="wrap two"><div><label>SPMB / PPDB</label><h2>Penerimaan Peserta Didik Baru</h2><p>Dapatkan informasi persyaratan, jadwal, dan mekanisme pendaftaran peserta didik baru MTsN 2 Rokan Hilir.</p><a class="btn" href="#kontak">Tanya Informasi</a></div><div class="check"><p>✓ Informasi persyaratan</p><p>✓ Jadwal pendaftaran</p><p>✓ Berkas yang diperlukan</p><p>✓ Pengumuman hasil seleksi</p></div></div></section>
+
+<section id="dokumen" class="section"><div class="wrap"><label>DOWNLOAD</label><h2>Dokumen</h2><div class="doc"><span>📄</span><div><b>Informasi SPMB</b><small>Dokumen informasi pendaftaran</small></div><button onclick="alert('Silakan unggah dokumen resmi melalui Dashboard Admin.')">Lihat</button></div><div class="doc"><span>📄</span><div><b>Profil Madrasah</b><small>Profil dan informasi madrasah</small></div><button onclick="alert('Silakan unggah dokumen resmi melalui Dashboard Admin.')">Lihat</button></div></div></section>
+
+<section id="kontak" class="section contact"><div class="wrap"><label>KONTAK</label><h2>Hubungi MTsN 2 Rokan Hilir</h2><div class="cards three"><div><b>Alamat</b><p>Darussalam No.105A, Bagan Batu Kota</p></div><div><b>WhatsApp</b><p>Tambahkan nomor resmi</p></div><div><b>Email</b><p>Tambahkan email resmi</p></div></div></div></section>
+<footer><div class="wrap"><b>MTsN 2 Rokan Hilir</b><span>© 2026 Website Resmi</span></div></footer>
+
+<div id="admin" class="modal"><div class="modalBox"><button class="close" onclick="closeAdmin()">×</button><h2>Dashboard Admin</h2><p class="muted">Demo frontend — data tersimpan di browser perangkat ini.</p><div class="login" id="login"><input id="user" placeholder="Username"><input id="pass" type="password" placeholder="Password"><button class="btn" onclick="login()">Masuk</button><small>Demo: admin / 1234</small></div><div id="panel" hidden>
+<div class="tabs"><button onclick="showTab('beritaTab')">Berita</button><button onclick="showTab('agendaTab')">Agenda</button><button onclick="showTab('galeriTab')">Galeri</button></div>
+<div id="beritaTab"><input id="nTitle" placeholder="Judul berita"><input id="nText" placeholder="Ringkasan"><button class="btn" onclick="addNews()">Tambah Berita</button></div>
+<div id="agendaTab" hidden><input id="eTitle" placeholder="Nama agenda"><input id="eDate" placeholder="Tanggal"><button class="btn" onclick="addEvent()">Tambah Agenda</button></div>
+<div id="galeriTab" hidden><input id="gTitle" placeholder="Judul galeri"><input id="gUrl" placeholder="URL gambar (https://...)"><button class="btn" onclick="addGallery()">Tambah Galeri</button></div>
+</div></div></div>
+<script src="script.js"></script>
+</body></html>
